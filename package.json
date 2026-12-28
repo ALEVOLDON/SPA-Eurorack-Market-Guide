@@ -12,7 +12,7 @@
     "autoprefixer": "^10.5.2",
     "postcss": "^8.5.16",
     "tailwindcss": "^4.3.2",
-    "vite": "^8.1.1"
+    "vite": "^8.1.7"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.2",
